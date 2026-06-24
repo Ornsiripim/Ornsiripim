@@ -1,16 +1,32 @@
-## Hi there 👋
+### Hi, I'm Ornsiripim 👋
 
-<!--
-**Ornsiripim/Ornsiripim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building things that make sense — from database queries to pet adoption websites.  
+Somewhere between data and design.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech stack**
+
+`SQL` `JavaScript` `Next.js` `EJS` `Node.js`
+
+---
+
+**Projects**
+
+| | |
+|---|---|
+| 🐾 [nextjs-pets](https://github.com/Ornsiripim/nextjs-pets) | Pet adoption platform built with Next.js |
+| 📊 [SQL_Project_Data_job_Analysis](https://github.com/Ornsiripim/SQL_Project_Data_job_Analysis) | Job market trends through SQL |
+| ⚙️ [express-pets](https://github.com/Ornsiripim/express-pets) | Express.js backend for the adoption site |
+
+---
+
+**2026 so far**
+
+- 42 contributions
+- 6 repositories
+- Learning: data storytelling + full-stack web
+
+---
+
+📬 noonnoon1503@gmail.com · Thailand
